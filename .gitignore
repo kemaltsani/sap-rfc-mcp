@@ -1,0 +1,19 @@
+# Secrets / local config - never commit
+.env
+*.env
+!.env.example
+systems/
+
+# Logs and traces
+logs/
+*.log
+dev_rfc*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Build output
+dist/
